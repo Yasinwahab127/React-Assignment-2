@@ -2,17 +2,17 @@ import { useState } from "react";
 import reactLogo from "./assets/react.svg";
 import viteLogo from "/vite.svg";
 import "./index.css";
-import image from "../public/1736617817873 (1).jpg";
+import image from "../public/photo.jpeg";
 
 function App() {
-  const name = "Rizwan Ullah";
+  const name = "Yasin Wahab";
   const profession = "Frontend Developer";
   const experience = 1;
   const skills = ["HTML", "CSS", "JavaScript", "React"];
   let profile = [
-    { Name: "Rizwan", Profission: "Developer", Qulification: "AD" },
-    { Name: "Irshad", Profission: "Graphic designer", Qulification: "BS" },
-    { Name: "Asad", Profission: "Socail Madia manager", Qulification: "FSC" },
+    { Name: "Yasin Wahab", Profission: "Developer", Qulification: "AD" },
+    { Name: "salman", Profission: "Graphic designer", Qulification: "BS" },
+    { Name: "Zakir", Profission: "Socail Madia manager", Qulification: "FSC" },
   ];
 
   return (
@@ -20,7 +20,7 @@ function App() {
       <h2>Create Profile Layout</h2>
       <div className="profile-card" style={{ padding: "15px" }}>
         <img src={image} alt="" />
-        <h2>Name: Rizwan Ullah</h2>
+        <h2>Name: Yasin Wahab</h2>
         <p>
           <span>Bio:</span> Mern Stack developer at SMIT Peshawar{" "}
         </p>
